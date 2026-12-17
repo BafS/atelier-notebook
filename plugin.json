@@ -1,0 +1,10 @@
+{
+  "id": "notebook",
+  "name": "Notebook",
+  "description": "Jupyter notebooks (.ipynb), read-only, with their outputs and plots.",
+  "version": "0.1.0",
+  "api": 0,
+  "icon": "icon.png",
+  "permissions": ["files", "exec", "panes"],
+  "views": [{ "id": "notebook", "title": "Jupyter notebook", "icon": "notebook.svg", "menu": true, "opens": [".ipynb"] }]
+}
